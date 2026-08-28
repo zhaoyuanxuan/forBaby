@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="面向7个月宝宝爸爸的每日育儿热点、观点角度与口播稿。">
+  <title>爸爸的今日育儿选题台｜2026-08-27</title>
+  <style>
+    :root {
+      --ink: #20241f;
+      --muted: #6e746c;
+      --paper: #f3f0e8;
+      --card: #fffdf8;
+      --green: #245a47;
+      --lime: #d9ef8b;
+      --orange: #f47d48;
+      --line: #d9d4c9;
+      --shadow: 0 18px 50px rgba(40, 46, 36, .10);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 4%, rgba(217,239,139,.68), transparent 24rem),
+        radial-gradient(circle at 92% 18%, rgba(244,125,72,.16), transparent 26rem),
+        var(--paper);
+      font-family: ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+    }
+
+    button, a { font: inherit; }
+    a { color: var(--green); text-underline-offset: 3px; }
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+
+    header { padding: 56px 0 30px; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 18px;
+      padding: 7px 12px;
+      border: 1px solid rgba(36,90,71,.24);
+      border-radius: 999px;
+      color: var(--green);
+      background: rgba(255,255,255,.5);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .08em;
+    }
+    .eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
+    h1 { max-width: 830px; margin: 0; font-size: clamp(42px, 7vw, 78px); line-height: 1.02; letter-spacing: -.055em; }
+    .lead { max-width: 760px; margin: 24px 0 0; color: #4f554e; font-size: 18px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .meta span { padding: 7px 12px; border-radius: 10px; background: rgba(255,255,255,.62); border: 1px solid var(--line); font-size: 13px; }
+
+    .today {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(270px, .75fr);
+      gap: 20px;
+      margin: 22px 0 34px;
+    }
+    .hero-card, .side-card, .topic {
+      background: rgba(255,253,248,.92);
+      border: 1px solid rgba(125,125,110,.22);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+    }
+    .hero-card { padding: clamp(26px, 4vw, 46px); position: relative; overflow: hidden; }
+    .hero-card::after { content: "01"; position: absolute; right: 24px; top: 0; color: rgba(36,90,71,.07); font-weight: 900; font-size: 150px; line-height: 1; }
+    .rank { color: var(--orange); font-size: 13px; font-weight: 900; letter-spacing: .1em; }
+    .hero-card h2 { max-width: 720px; margin: 10px 0 14px; font-size: clamp(30px, 4.5vw, 53px); line-height: 1.12; letter-spacing: -.035em; }
+    .hook { position: relative; z-index: 1; margin: 24px 0 0; padding: 18px 20px; border-left: 5px solid var(--orange); background: #fff6e8; font-size: 18px; font-weight: 760; }
+    .side-card { padding: 26px; background: var(--green); color: #f8f3e8; }
+    .side-card h3 { margin: 0 0 15px; font-size: 19px; }
+    .side-card ol { margin: 0; padding-left: 1.2em; }
+    .side-card li + li { margin-top: 12px; }
+    .side-card small { display: block; margin-top: 22px; color: #cfe2d8; }
+
+    .toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 34px 0 18px; }
+    .toolbar h2 { margin: 0; font-size: 27px; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter, .copy {
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.7);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 8px 13px;
+      cursor: pointer;
+      transition: .2s ease;
+    }
+    .filter:hover, .filter.active { background: var(--green); color: white; border-color: var(--green); }
+
+    .topics { display: grid; gap: 18px; }
+    .topic { padding: clamp(22px, 4vw, 38px); }
+    .topic-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 22px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+    .tag { padding: 4px 9px; border-radius: 999px; background: #edf3d4; color: #405322; font-size: 12px; font-weight: 800; }
+    .tag.hot { background: #ffdfd0; color: #8a3718; }
+    .topic h3 { margin: 0; max-width: 760px; font-size: clamp(23px, 3vw, 34px); line-height: 1.22; letter-spacing: -.025em; }
+    .score { min-width: 78px; color: var(--green); text-align: right; font-size: 13px; font-weight: 800; }
+    .score strong { display: block; font-size: 27px; line-height: 1.1; }
+    .angle { margin: 18px 0; color: #51564f; font-size: 16px; }
+    details { margin-top: 14px; border-top: 1px dashed var(--line); padding-top: 14px; }
+    summary { cursor: pointer; font-weight: 850; color: var(--green); }
+    .script { margin-top: 14px; padding: 20px; border-radius: 17px; background: #f6f3ea; white-space: pre-line; }
+    .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+    .copy { background: var(--lime); border-color: #bdd568; font-weight: 850; }
+    .copy:hover { transform: translateY(-1px); }
+    .question { color: var(--muted); font-size: 14px; }
+    .sources { margin: 15px 0 0; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    .ratings { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+    .ratings span { padding: 5px 9px; border-radius: 8px; background: #efede5; color: #596058; font-size: 12px; font-weight: 750; }
+
+    .career-module {
+      margin: 34px 0 42px;
+      padding: clamp(24px, 5vw, 52px);
+      border-radius: 28px;
+      color: #f3f2ea;
+      background:
+        radial-gradient(circle at 88% 12%, rgba(217,239,139,.18), transparent 20rem),
+        linear-gradient(145deg, #17211e 0%, #1c282c 58%, #252b31 100%);
+      box-shadow: 0 24px 60px rgba(19,29,25,.2);
+    }
+    .career-head { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(240px, .75fr); gap: 28px; align-items: end; }
+    .career-kicker { margin: 0 0 12px; color: var(--lime); font-size: 12px; font-weight: 900; letter-spacing: .12em; }
+    .career-module h2 { max-width: 720px; margin: 0; font-size: clamp(30px, 5vw, 56px); line-height: 1.08; letter-spacing: -.04em; }
+    .career-intro { margin: 0; color: #cbd2cc; font-size: 16px; }
+    .identity-line { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 30px; }
+    .identity-line span { padding: 6px 11px; border: 1px solid rgba(255,255,255,.18); border-radius: 999px; color: #e9eee8; font-size: 12px; }
+    .signal-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .signal { padding: 20px; border: 1px solid rgba(255,255,255,.12); border-radius: 18px; background: rgba(255,255,255,.055); }
+    .signal small { color: #aab9b1; font-weight: 800; }
+    .signal h3 { margin: 8px 0 10px; color: white; font-size: 19px; line-height: 1.3; }
+    .signal p { margin: 0; color: #cbd2cc; font-size: 14px; }
+    .career-feature { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(250px, .55fr); gap: 16px; margin-top: 16px; }
+    .career-script, .career-guardrails { padding: clamp(20px, 3vw, 30px); border-radius: 20px; }
+    .career-script { background: #f3f0e8; color: var(--ink); }
+    .career-script .tag { display: inline-block; margin-bottom: 10px; }
+    .career-script h3, .career-guardrails h3 { margin: 0 0 10px; font-size: 22px; }
+    .career-script .script { background: white; }
+    .career-script summary { color: var(--green); }
+    .career-guardrails { background: var(--lime); color: #263023; }
+    .career-guardrails ul { margin: 12px 0 0; padding-left: 1.2em; }
+    .career-guardrails li + li { margin-top: 9px; }
+    .career-sources { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.14); color: #aebbb4; font-size: 13px; }
+    .career-sources a { color: #e6f5ae; }
+
+    .note { margin: 28px 0 56px; padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.45); color: var(--muted); font-size: 14px; }
+    footer { padding: 0 0 44px; color: var(--muted); font-size: 13px; }
+    [hidden] { display: none !important; }
+
+    @media (max-width: 760px) {
+      header { padding-top: 34px; }
+      .today { grid-template-columns: 1fr; }
+      .career-head, .career-feature, .signal-grid { grid-template-columns: 1fr; }
+      .topic-top { display: block; }
+      .score { margin-top: 12px; text-align: left; }
+    }
+    @media print {
+      body { background: white; }
+      .filters, .copy { display: none; }
+      .hero-card, .side-card, .topic { box-shadow: none; break-inside: avoid; }
+      details[open] summary { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <p class="eyebrow">DAD'S DAILY BRIEF · 每日 08:00 更新</p>
+    <h1>今天，爸爸可以讲什么？</h1>
+    <p class="lead">给一位正在陪伴 7 个月宝宝成长的爸爸：从当下公开讨论和权威信息里，提炼能引起共鸣、又不贩卖焦虑的内容。</p>
+    <div class="meta">
+      <span>2026 年 8 月 27 日 · 星期四</span>
+      <span>4 个备选话题</span>
+      <span>口播建议 60–90 秒</span>
+      <span>身份视角：一线带娃爸爸</span>
+      <span>新增：36 岁职业转身观察</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="today" aria-label="今日首选">
+      <article class="hero-card">
+        <div class="rank">今日最值得讲</div>
+        <h2>你指你的，他啃他的：7 个月真不用急着练“专注力”</h2>
+        <p>昨天，中文育儿页面开始讨论 8–11 月龄的“共同注意”；8 月 25 日又有一项婴儿注意研究发布。今天最值得讲的不是怎么把宝宝练得更专注，而是怎么分清“陪他玩”和“给他考核”。</p>
+        <div class="hook">开场钩子：你指着窗外喊“看车车”，宝宝看你一眼，低头继续啃袜子。先别急——他不配合，不等于他落后。</div>
+      </article>
+      <aside class="side-card">
+        <h3>今天的表达原则</h3>
+        <ol>
+          <li>先讲自己家的具体一幕，再谈观点。</li>
+          <li>承认不同家庭处境，不替所有父母下结论。</li>
+          <li>医疗、喂养内容只做经验分享，并给出处。</li>
+        </ol>
+        <small>一句话基调：真实、有分寸，留下讨论空间。</small>
+      </aside>
+    </section>
+
+    <section class="career-module" aria-labelledby="career-title">
+      <div class="career-head">
+        <div>
+          <p class="career-kicker">DAILY TURN · CHINA + GLOBAL WEB</p>
+          <h2 id="career-title">36 岁全职奶爸<br>转身观察</h2>
+        </div>
+        <p class="career-intro">今天不讲“逆袭”。今天聊一个更具体的问题：被裁以后，求职和带娃同时占满一天，怎么不让自己两头都觉得亏欠？</p>
+      </div>
+      <div class="identity-line" aria-label="模块关键词">
+        <span>互联网大厂被裁</span><span>36 岁</span><span>7 个月宝宝</span><span>并购与岗位消失</span><span>求职节奏</span><span>男性自嘲</span>
+      </div>
+
+      <div class="signal-grid" aria-label="跨语言互联网讨论信号">
+        <article class="signal">
+          <small>Reddit / daddit · 英语 · 8 月 26 日</small>
+          <h3>35 岁、孩子 8 个月，公司并购后岗位没了</h3>
+          <p>这条新帖抓取时约 463 个赞。标题先拿年龄和记不清月龄自嘲，评论区则在分享“以为能干到退休”的失落。男人先讲笑话，再讲难受，很有共鸣。</p>
+        </article>
+        <article class="signal">
+          <small>Reddit / developersIndia · 英语/印度 · 8 月 24 日</small>
+          <h3>“还没被裁，已经睡不着了”</h3>
+          <p>一条裁员恐慌帖获得约 124 个赞；同日另一位开发者被裁后的帖子约 986 个赞。讨论焦点不是技术方案，而是漫长等待如何消耗人。</p>
+        </article>
+        <article class="signal">
+          <small>第一财经 · 中文 · 8 月 25 日</small>
+          <h3>AI 改的不只是工具，也在改组织架构</h3>
+          <p>国内大厂正在收拢重叠的 AI 产品线，把资源集中到办公场景。对职场人来说，岗位风险常来自业务合并和方向急转，并不能简单等同于“能力不行”。</p>
+        </article>
+        <article class="signal">
+          <small>澎湃新闻 · 中文 · 8 月 25 日</small>
+          <h3>被突然解约的不只是中年人</h3>
+          <p>常州一家公司与 107 名应届毕业生解除合同，引发通报和后续就业帮扶。年龄门槛是真的，但组织失信和用工波动正在影响更多阶段的人。</p>
+        </article>
+      </div>
+
+      <div class="career-feature">
+        <article class="career-script">
+          <span class="tag hot">本模块今日首选</span>
+          <h3>失业以后，别把每一分钟都变成求职</h3>
+          <p class="angle"><b>建议立场：</b>求职需要计划，但失业不是全天候自证期。把“今天有没有面试”和“今天有没有带好孩子”拆成两张成绩单，少一点双重亏欠。</p>
+          <details open>
+            <summary>展开 75–90 秒口播稿</summary>
+            <div class="script" id="script-career">今天我在一个海外爸爸论坛，刷到一条帖子。
+
+35 岁，孩子 8 个月，公司被收购，岗位没了。
+
+标题还先拿自己的年龄开了个玩笑。
+
+我看到第一反应是：太像很多男人了。遇到难事，先自嘲一下。好像不把话说轻一点，就显得自己扛不住。
+
+我 36 岁，也经历过大厂裁员，现在全职带 7 个月的宝宝。
+
+最磨人的，不一定是带娃，也不一定是投简历。是这两件事一起追着你问：你今天到底干成了什么？
+
+陪孩子的时候惦记岗位。刷岗位的时候又觉得没陪好孩子。一天忙到晚，两张卷子都像没答完。
+
+我现在想把它们拆开。求职，留一段完整时间认真做。带娃的时候，就先把招聘软件关掉。
+
+失业不是全天候自证期。暂停一会儿，也不等于躺平。
+
+如果是你，被裁后的第一周，会马上开始海投，还是先让自己停几天？</div>
+          </details>
+          <div class="actions"><button class="copy" data-copy="script-career">复制口播稿</button><span class="question">评论区问题：被裁后的第一周，应该海投还是先停一下？</span></div>
+        </article>
+        <aside class="career-guardrails">
+          <h3>今天别踩这 4 个坑</h3>
+          <ul>
+            <li>不把自嘲等同于情绪稳定。</li>
+            <li>不把所有岗位消失都算在 AI 头上。</li>
+            <li>不劝所有人“先休息”，现金流不同。</li>
+            <li>不展示伴侣、孩子或前公司的隐私。</li>
+          </ul>
+        </aside>
+      </div>
+
+      <p class="career-sources">本期跨语言来源：<a href="https://www.reddit.com/r/daddit/comments/1vzczl1/8mo_like_35_or_something_need_to_check_with_my/" target="_blank" rel="noreferrer">Reddit / daddit：35 岁爸爸遭遇并购裁撤，8 月 26 日</a>；<a href="https://www.reddit.com/r/developersIndia/comments/1vx4tjb/at_26_i_feel_my_life_is_finished_might_get_laid/" target="_blank" rel="noreferrer">Reddit / developersIndia：裁员预期与焦虑，8 月 24 日</a>；<a href="https://www.yicai.com/news/103332414.html" target="_blank" rel="noreferrer">第一财经：大厂 AI 产品线收拢，8 月 25 日</a>；<a href="https://www.thepaper.cn/newsDetail_forward_33847318" target="_blank" rel="noreferrer">澎湃：107 名应届生被解约，8 月 25 日</a>；<a href="https://www.pewresearch.org/social-trends/2026/06/16/how-working-parents-divide-family-responsibilities/" target="_blank" rel="noreferrer">Pew Research：工作与育儿边界调查，2026 年</a>。</p>
+    </section>
+
+    <div class="toolbar">
+      <h2>今日选题清单</h2>
+      <div class="filters" aria-label="筛选选题">
+        <button class="filter active" data-filter="all">全部</button>
+        <button class="filter" data-filter="growth">成长</button>
+        <button class="filter" data-filter="media">屏幕</button>
+        <button class="filter" data-filter="policy">公共议题</button>
+        <button class="filter" data-filter="family">家庭分工</button>
+      </div>
+    </div>
+
+    <section class="topics">
+      <article class="topic" data-category="growth">
+        <div class="topic-top">
+          <div>
+            <div class="tags"><span class="tag hot">昨日公开讨论</span><span class="tag">8 月 25 日新研究</span><span class="tag">7–9 月龄</span></div>
+            <h3>01｜你指着风扇喊半天，宝宝偏去啃袜子：要不要练“共同注意”？</h3>
+          </div>
+          <div class="score"><strong>93</strong>选题分</div>
+        </div>
+        <div class="ratings"><span>新鲜度 5/5</span><span>共鸣度 5/5</span><span>争议度 4/5</span><span>爸爸适配 5/5</span></div>
+        <p class="angle"><b>讨论两边：</b>一边担心错过训练窗口，想每天打卡；另一边认为婴儿能力有自己的节奏。<b>建议立场：</b>可以陪玩，别考核。新研究解释了婴儿注意时身体与大脑的配合，但不是家庭训练说明书。</p>
+        <details open>
+          <summary>展开 60–90 秒口播稿</summary>
+          <div class="script" id="script-1">你指着窗外说“看车车”，宝宝看你一眼，低头继续啃袜子。
+
+先别急着给他报早教。
+
+昨天有篇中文育儿文章在聊 8 到 11 个月的“共同注意”。刚好前天也有一项婴儿注意研究发布。它发现，宝宝专注的时候，不只是大脑在工作，身体的自主神经也在配合。
+
+但研究不是家庭训练说明书。
+
+9 个月的发育参考，更常看的是：叫名字会不会转头，玩躲猫猫会不会笑，东西掉了会不会找。
+
+7 个月最适合做的，还是一起玩。跟着他的目光说一说，指一指，然后等几秒。看了就回应，没看也别硬扳他的头。
+
+玩可以，考核真没必要。
+
+你家宝宝最近最爱盯什么？</div>
+        </details>
+        <div class="actions"><button class="copy" data-copy="script-1">复制口播稿</button><span class="question">评论区问题：你会给宝宝做早教打卡吗？</span></div>
+        <p class="sources">来源：<a href="https://www.mama.cn/baby/yinger/article/798184.html" target="_blank" rel="noreferrer">妈妈网：8–11 月龄共同注意讨论，2026-08-26</a>；<a href="https://www.nature.com/articles/s42003-026-10761-4" target="_blank" rel="noreferrer">Communications Biology：婴儿注意中的自主神经—神经耦合，2026-08-25</a>；<a href="https://www.cdc.gov/act-early/milestones/9-months.html" target="_blank" rel="noreferrer">CDC 9 月龄发育里程碑，2026-05-15</a>。发育清单不是诊断工具；若接近 9 月龄仍对名字没有反应或存在其他担忧，请咨询儿童保健专业人员。</p>
+      </article>
+
+      <article class="topic" data-category="media">
+        <div class="topic-top">
+          <div>
+            <div class="tags"><span class="tag hot">高共鸣</span><span class="tag">容易站队</span><span class="tag">不批判父母</span></div>
+            <h3>02｜手机一拿宝宝就安静：这是救急，还是“电子带娃”？</h3>
+          </div>
+          <div class="score"><strong>91</strong>选题分</div>
+        </div>
+        <div class="ratings"><span>新鲜度 3/5</span><span>共鸣度 5/5</span><span>争议度 5/5</span><span>爸爸适配 5/5</span></div>
+        <p class="angle"><b>讨论两边：</b>有人认为婴儿就该零屏幕；也有人说独自带娃时，手机就是几分钟的救命工具。<b>建议立场：</b>别羞辱救急的父母，也别让屏幕长期“当班”。关键不是有没有用过，而是它有没有替代真人互动。</p>
+        <details>
+          <summary>展开 60–90 秒口播稿</summary>
+          <div class="script" id="script-2">手机一亮，宝宝立刻安静。
+
+你说它没用吧，真不是。你说它好用吧，也是真好用。
+
+问题不在于用过一次。问题是，最后是不是只剩这一招。
+
+一项跟踪 9 到 30 月龄家庭的研究发现，父母压力、拿屏幕安抚孩子、孩子的行为困难，可能会互相影响。注意，是互相影响，不是说看一次手机就会出问题。
+
+儿科建议也比较明确：婴儿尽量少接触屏幕，别让它顶掉玩耍和真人互动。视频通话这种有人陪着解释的场景，另当别论。
+
+所以我的做法很简单：真撑不住时，短暂救个场，不给自己扣帽子。缓过来以后，再把手机收掉，换回抱一抱、说说话、地上玩。
+
+手机可以救场，别让它长期当班。
+
+你独自带娃最累的时候，会不会用手机顶几分钟？</div>
+        </details>
+        <div class="actions"><button class="copy" data-copy="script-2">复制口播稿</button><span class="question">评论区问题：短暂救急和电子带娃，界线在哪里？</span></div>
+        <p class="sources">来源：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13078718/" target="_blank" rel="noreferrer">2026 年纵向研究：育儿压力、屏幕安抚与幼儿行为的双向关系</a>；<a href="https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/screen-time-for-infants/" target="_blank" rel="noreferrer">美国儿科学会婴儿屏幕建议</a>；<a href="https://www.who.int/news-room/detail/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more" target="_blank" rel="noreferrer">世界卫生组织 5 岁以下活动与屏幕建议</a>；<a href="https://www.chinanews.com/life/2026/08-03/10671015.shtml" target="_blank" rel="noreferrer">中新网：“电子带娃”公开讨论</a>。研究涉及 9–30 月龄，不应直接推断单次屏幕使用造成某种结果。</p>
+      </article>
+
+      <article class="topic" data-category="policy">
+        <div class="topic-top">
+          <div>
+            <div class="tags"><span class="tag hot">8 月 23 日新政</span><span class="tag">国际比较</span><span class="tag">高讨论度</span></div>
+            <h3>03｜养娃最缺的是钱，还是“敢请假的时间”？</h3>
+          </div>
+          <div class="score"><strong>88</strong>选题分</div>
+        </div>
+        <div class="ratings"><span>新鲜度 5/5</span><span>共鸣度 4/5</span><span>争议度 5/5</span><span>爸爸适配 4/5</span></div>
+        <p class="angle"><b>讨论两边：</b>现金支持最直接；但托育价格和受保护的育儿假，可能更能改变家庭每天的选择。<b>建议立场：</b>不照搬别国政策，只借它问一个中国父母也熟悉的问题：孩子临时需要人时，谁能放心地请假？</p>
+        <details>
+          <summary>展开 60–90 秒口播稿</summary>
+          <div class="script" id="script-3">新加坡刚公布了一套新的家庭支持政策。
+
+一个孩子，每位在职父母一年 8 天育儿假；两个孩子 10 天；三个或更多，12 天。政府还提出，要把全日制托儿和婴儿照护费用继续往下压。
+
+我看完最羡慕的，其实不是补多少钱。
+
+是“时间”也被算进了育儿成本。
+
+孩子突然发烧，谁敢请假？托育临时停了，谁来接？很多家庭不是没人愿意管，是每个人都怕自己的工作先出问题。
+
+当然，不同国家不能简单抄答案。但这个思路挺值得聊：支持父母，不能只在孩子出生时发一笔钱。之后每一次生病、接送、照护中断，也得有人接得住。
+
+如果只能先加一个：现金补贴、更多育儿假、便宜可靠的托育，你最想要哪个？</div>
+        </details>
+        <div class="actions"><button class="copy" data-copy="script-3">复制口播稿</button><span class="question">评论区问题：钱、假期、托育，只能选一个你选什么？</span></div>
+        <p class="sources">来源：<a href="https://www.pmo.gov.sg/newsroom/ndr2026/" target="_blank" rel="noreferrer">新加坡总理公署 2026 国庆群众大会讲话，2026-08-23</a>；<a href="https://www.gov.sg/ndr2026/families/" target="_blank" rel="noreferrer">新加坡政府家庭支持说明，更新于 2026-08-24</a>；<a href="https://www.zaobao.com.sg/specials/the-audio-brief/20260824" target="_blank" rel="noreferrer">联合早报中文简报，2026-08-24</a>。文中金额与假期适用于新加坡公民家庭，实施细节仍会陆续公布。</p>
+      </article>
+
+      <article class="topic" data-category="family">
+        <div class="topic-top">
+          <div>
+            <div class="tags"><span class="tag">夫妻分工</span><span class="tag">妈妈复工</span><span class="tag">爸爸别等派单</span></div>
+            <h3>04｜“我也没少干”，为什么另一半听完更生气？</h3>
+          </div>
+          <div class="score"><strong>89</strong>选题分</div>
+        </div>
+        <div class="ratings"><span>新鲜度 3/5</span><span>共鸣度 5/5</span><span>争议度 5/5</span><span>爸爸适配 5/5</span></div>
+        <p class="angle"><b>讨论两边：</b>爸爸按完成的任务计数，妈妈可能还在承担发现问题、安排和提醒。<b>建议立场：</b>真正的共担不是“叫我就做”，而是完整认领一条流程，让另一半暂时不用操心。</p>
+        <details>
+          <summary>展开 60–90 秒口播稿</summary>
+          <div class="script" id="script-4">很多爸爸会说：我也没少干啊。
+
+很多妈妈听完，反而更生气。
+
+问题可能不在干了多少。一个人在算任务，另一个人在管整个系统。
+
+奶瓶是你洗的。但什么时候该洗、奶粉快没了没有、下一顿几点吃，还是她在想。你确实干活了，她的大脑却一直没下班。
+
+一份 2026 年的工作父母调查里，妈妈和爸爸对“家务是不是平分”的判断，差得挺明显。谁在做，和谁觉得自己在做，本来就可能不是一回事。
+
+我现在更认同一种分法：别等派单，直接认领一整条流程。比如辅食，从买、做、喂，到最后收拾，全归我。另一半这段时间真的不用想。
+
+别比谁干了多少分钟。看有没有一个人，能放心地完全下班。
+
+你家最容易漏掉的“隐形任务”是什么？</div>
+        </details>
+        <div class="actions"><button class="copy" data-copy="script-4">复制口播稿</button><span class="question">评论区问题：哪项家务看着小，背后的管理最累？</span></div>
+        <p class="sources">来源：<a href="https://www.pewresearch.org/social-trends/2026/06/16/how-working-parents-divide-family-responsibilities/" target="_blank" rel="noreferrer">Pew Research：双职工父母的家庭分工，2026-06-16</a>；<a href="https://pubmed.ncbi.nlm.nih.gov/41986263/" target="_blank" rel="noreferrer">中国 6–24 月龄儿童家庭父亲参与与母亲育儿压力研究，2026</a>；<a href="https://www.mama.cn/baby/yinger/article/797162.html" target="_blank" rel="noreferrer">中文公开讨论信号：妈妈复工后的爸爸任务，2026-08-18</a>。调查来自特定样本，不能替代对单个家庭的判断。</p>
+      </article>
+    </section>
+
+    <aside class="note">
+      <b>编辑说明：</b>今天的“热度”来自公开页面的新近性、可核查互动信号、政策影响面与场景相关度，不代表任何平台官方热搜排名。微博、小红书和抖音未能直接核验；页面只标注“公开讨论信号”。医学与发育内容用于选题，不替代医生诊断。
+    </aside>
+  </main>
+
+  <footer class="wrap">爸爸的今日育儿选题台 · 真实经历优先于完美人设 · 页面由每日任务更新</footer>
+
+  <script>
+    const filters = document.querySelectorAll('.filter');
+    const topics = document.querySelectorAll('.topic');
+    filters.forEach(button => button.addEventListener('click', () => {
+      filters.forEach(item => item.classList.remove('active'));
+      button.classList.add('active');
+      topics.forEach(topic => {
+        topic.hidden = button.dataset.filter !== 'all' && topic.dataset.category !== button.dataset.filter;
+      });
+    }));
+
+    document.querySelectorAll('.copy').forEach(button => button.addEventListener('click', async () => {
+      const text = document.getElementById(button.dataset.copy).innerText;
+      await navigator.clipboard.writeText(text);
+      const original = button.textContent;
+      button.textContent = '已复制';
+      setTimeout(() => button.textContent = original, 1400);
+    }));
+  </script>
+</body>
+</html>
