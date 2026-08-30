@@ -27,7 +27,7 @@ jobs:
 
       - name: Generate today's brief
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.FORBABY }}
         run: node scripts/generate-brief.mjs
 
       - name: Publish updated brief
